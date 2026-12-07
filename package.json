@@ -1,0 +1,22 @@
+{
+  "name": "berkahmotors-landingpage",
+  "version": "1.0.0",
+  "description": "Landing Page Resmi Berkah Motorss - Bengkel & Service Motor Tambun Utara, Bekasi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.0.0",
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

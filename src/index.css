@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Custom 5-Stop Blue Gradient Palette */
+  --color-navy-950: #021024;
+  --color-navy-900: #052659;
+  --color-steel-500: #5483B3;
+  --color-steel-300: #7DA0CA;
+  --color-ice-100: #C1E8FF;
+
+  /* Action Brand Accents (PRD) */
+  --color-wa-green: #16A34A;
+  --color-wa-green-dark: #15803D;
+  --color-shopee: #EE4D2D;
+  --color-shopee-dark: #D73E20;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #F7FBFF;
+    color: #021024;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.025em;
+  }
+}
+
+/* Smooth Editorial Gradients (Direct from 5-stop palette, zero AI grid/glow clutter) */
+.bg-hero-gradient {
+  background: linear-gradient(165deg, #021024 0%, #052659 62%, #295282 100%);
+}
+
+.bg-editorial-dark {
+  background: linear-gradient(145deg, #021024 0%, #052659 100%);
+}
+
+.bg-shopee-gradient {
+  background: linear-gradient(135deg, #021024 0%, #052659 55%, #3d6b9c 100%);
+}
+
+.bg-footer-gradient {
+  background: linear-gradient(180deg, #052659 0%, #021024 55%);
+}
+
+.bg-ice-surface {
+  background: linear-gradient(180deg, #F7FBFF 0%, #EDF6FF 100%);
+}

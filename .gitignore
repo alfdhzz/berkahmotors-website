@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+prd_landing_page_berkah_motorss.md
